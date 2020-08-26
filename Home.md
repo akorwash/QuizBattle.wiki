@@ -6,3 +6,8 @@
   * [Game Endpoints](https://github.com/akorwash/QuizBattle/wiki/APIs-Documentation#game-endpoints)
 
 
+* [WS Documention](https://github.com/akorwash/QuizBattle/wiki/WS-Documention)
+  * [WS Endpoints](https://github.com/akorwash/QuizBattle/wiki/WS-Documention#ws-endpoints)
+  * [WebRTC Endpoints](#)
+
+

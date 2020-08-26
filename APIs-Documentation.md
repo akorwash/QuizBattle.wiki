@@ -184,3 +184,51 @@ type UserModel struct {
 }
 ```
 ***
+- `/game/publicbattles`  required auth **`bearer token`** header
+> Response **200**:  `Game[]`
+ ``` 
+type Game struct {
+	ID         int64
+	IsPublic   bool
+	User       UserModel
+	TimeLine   []string
+	IsActive   bool
+	JoinedUser []UserModel
+}
+
+type UserModel struct {
+	ID       int64
+	Fullname string
+}
+```
+> Response **400**:
+```
+{
+ "error" : "error message"
+}
+```
+***
+- `/game/mybattles`  required auth **`bearer token`** header
+> Response **200**:  `Game[]`
+ ``` 
+type Game struct {
+	ID         int64
+	IsPublic   bool
+	User       UserModel
+	TimeLine   []string
+	IsActive   bool
+	JoinedUser []UserModel
+}
+
+type UserModel struct {
+	ID       int64
+	Fullname string
+}
+```
+> Response **400**:
+```
+{
+ "error" : "error message"
+}
+```
+***

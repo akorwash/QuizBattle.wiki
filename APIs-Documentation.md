@@ -1,6 +1,7 @@
 #  Auth endpoints
 
 - `/user/createuser`
+> METHOD TYPE **[POST]** <br>
 > body:
  ``` 
 type CreateAccountModel struct {
@@ -31,6 +32,7 @@ type UserAccount struct {
 
 ***
 - `/user/login`
+> METHOD TYPE **[POST]** <br>
 > body:
  ``` 
 type UserLogin struct {
@@ -58,7 +60,8 @@ type UserAccount struct {
 
 ***
 # User Endpoints
-- `/api/v1/user/updateuser`  required auth **`bearer token`** header
+- `/api/v1/user/updateuser`  required auth **`bearer token`** header    
+> METHOD TYPE **[POST]** <br>
 > body:
 ```
 type UpdateAccountModel struct {
@@ -89,6 +92,7 @@ type UserAccount struct {
 ***
 # Game Endpoints
 - `/api/v1/game/new`  required auth **`bearer token`** header
+> METHOD TYPE **[POST]** <br>
 > body:
 ```
 type CreateGameModel struct {
@@ -121,7 +125,7 @@ type UserModel struct {
 ***
 - `/api/v1/game/join/{id}`  required auth **`bearer token`** header
   - {id} accept only number, 0 will create a new game
-
+> METHOD TYPE **[POST]** <br>
 > Response **200**:
  ``` 
 type Game struct {
@@ -154,7 +158,7 @@ type UserModel struct {
 - `/api/v1/game/join/{id}/{mod}`  required auth **`bearer token`** header
   - {mod} accept string "any" or "spc"
   - {id} accept only number, 0 will create a new game
-
+> METHOD TYPE **[POST]** <br>
 > Response **200**:
  ``` 
 type Game struct {
@@ -185,6 +189,7 @@ type UserModel struct {
 ```
 ***
 - `/game/publicbattles`  required auth **`bearer token`** header
+> METHOD TYPE **[GET]** <br>
 > Response **200**:  `Game[]`
  ``` 
 type Game struct {
@@ -209,6 +214,7 @@ type UserModel struct {
 ```
 ***
 - `/game/mybattles`  required auth **`bearer token`** header
+> METHOD TYPE **[GET]** <br>
 > Response **200**:  `Game[]`
  ``` 
 type Game struct {

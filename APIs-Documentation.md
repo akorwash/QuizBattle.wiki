@@ -188,6 +188,38 @@ type UserModel struct {
 }
 ```
 ***
+- `/api/v1/game/exit/{id}`  required auth **`bearer token`** header
+  - {id} accept only number, 0 will create a new game
+> METHOD TYPE **[POST]** <br>
+> Response **200**:
+ ``` 
+type Game struct {
+	ID         int64
+	IsPublic   bool
+	User       UserModel
+	TimeLine   []string
+	IsActive   bool
+	JoinedUser []UserModel
+}
+
+type UserModel struct {
+	ID       int64
+	Fullname string
+}
+```
+> Response **400**:
+```
+{
+ "error" : "error message"
+}
+```
+> Response **404**:
+```
+{
+ "error" : "error message"
+}
+```
+***
 - `/game/publicbattles`  required auth **`bearer token`** header
 > METHOD TYPE **[GET]** <br>
 > Response **200**:  `Game[]`
